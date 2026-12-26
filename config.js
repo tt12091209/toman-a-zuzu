@@ -1,2 +1,2 @@
-export const URL = 'https://YOUR-PROJECT.supabase.co';
-export const KEY = 'YOUR-PUBLISHABLE-KEY';
+export const URL = 'https://rogpbotfwsoakmsnoerx.supabase.co';
+export const KEY = 'sb_publishable_ly36zuyYEz93g5VCvamp3g_mZlAnl6V';
